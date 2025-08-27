@@ -1,0 +1,1 @@
+print("False") task.wait(1.0) print("Your Ip Has Been Lesked!") task.wsit(5.0) print("Succesfully Collected Your Data!")
